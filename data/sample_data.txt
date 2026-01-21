@@ -1,0 +1,7 @@
+SKU,Name,Category,Price,Quantity
+
+PROD001,Laptop,Electronics,75000,25
+PROD002,Keyboard,Electronics,2500,3
+PROD003,Mouse,Electronics,1200,5
+PROD004,Notebook,Stationery,50,100
+PROD005,Pen,Stationery,10,200
